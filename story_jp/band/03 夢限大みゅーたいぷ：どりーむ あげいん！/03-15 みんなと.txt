@@ -35,7 +35,7 @@
 ユノ: ？
 ののか: <size=150%>っも～～～～～～～～～～～～～～！！！！！！！
 ユノ: え……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000027/data/adv_still_charaillust_000027/adv_still_charaillust_000027.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000027/data/adv_still_charaillust_000027/adv_still_charaillust_000027.webp)
 ののか: <size=140%>もう！　もう！ も～～～～～～～～～～～～～～～～～！！！！！！
 ののか: みんな言いたい放題！　帰ってとか！
 ののか: 話しかけるなとか、嫌いとか！
@@ -135,7 +135,7 @@
 一同: <size=150%>かんぱーい！
 (Transition)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000266/data/adv_still_anime_000266/adv_still_anime_000266.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000266/data/adv_still_anime_000266/adv_still_anime_000266.webp)
 ユイナ: うま～
 (Transition)
 (Background change)
@@ -178,26 +178,26 @@
 カエデ & ユイナ: おー！
 ユノ: ――こいつらと生きていくんだ。 音楽で
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000267/data/adv_still_anime_000267/adv_still_anime_000267.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000268/data/adv_still_anime_000268/adv_still_anime_000268.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000267/data/adv_still_anime_000267/adv_still_anime_000267.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000268/data/adv_still_anime_000268/adv_still_anime_000268.webp)
 (Caption): 兼 supermacy バンド 練習室！ やった～ 認可済
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000269/data/adv_still_anime_000269/adv_still_anime_000269.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000270/data/adv_still_anime_000270/adv_still_anime_000270.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000269/data/adv_still_anime_000269/adv_still_anime_000269.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000270/data/adv_still_anime_000270/adv_still_anime_000270.webp)
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000267/data/adv_still_anime_000267/adv_still_anime_000267.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000268/data/adv_still_anime_000268/adv_still_anime_000268.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000267/data/adv_still_anime_000267/adv_still_anime_000267.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000268/data/adv_still_anime_000268/adv_still_anime_000268.webp)
 (Caption): 兼 supermacy バンド 練習室！ やった～ 認可済
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000269/data/adv_still_anime_000269/adv_still_anime_000269.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000270/data/adv_still_anime_000270/adv_still_anime_000270.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000291/data/adv_still_anime_000291/adv_still_anime_000291.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000269/data/adv_still_anime_000269/adv_still_anime_000269.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000270/data/adv_still_anime_000270/adv_still_anime_000270.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000291/data/adv_still_anime_000291/adv_still_anime_000291.webp)
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000292/data/adv_still_anime_000292/adv_still_anime_000292.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000292/data/adv_still_anime_000292/adv_still_anime_000292.webp)
 (Transition)
 ユノ: 来年も、またその次も、高校生になっても
 ユノ: 大人になっても、ずっと
 ユノ: あたしたち、最高のバンドだ！
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000291/data/adv_still_anime_000291/adv_still_anime_000291.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000291/data/adv_still_anime_000291/adv_still_anime_000291.webp)
 ユノ: 結局、バンドは一年で解散した
 ユノ: みんな『自分の夢ができたから辞めたい』って いつもみたいに笑ってたよ
 (Transition)
@@ -298,7 +298,7 @@
 ユノ: 好き放題だな
 律: ユノさんが教えてくれたんですよ？
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000225/data/adv_still_anime_000225/adv_still_anime_000225.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000225/data/adv_still_anime_000225/adv_still_anime_000225.webp)
 (Transition)
 (Background change)
 ユノ: ……
@@ -355,7 +355,7 @@
 律: ……
 律: そっか
 ののか: <size=150%>都子ちゃんもダーイヴ！
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000015/data/adv_still_charaillust_000015/adv_still_charaillust_000015.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000015/data/adv_still_charaillust_000015/adv_still_charaillust_000015.webp)
 都子: いやいやいや！
 ユノ: てか夜の海ほんとに危ないからやめな
 ののか: ！　そうかも！

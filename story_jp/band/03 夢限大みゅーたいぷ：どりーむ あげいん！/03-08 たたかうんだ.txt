@@ -89,13 +89,13 @@
 あられ: スマホ、スマホ……！
 あられ: よし……
 あられ: …………
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000240/data/adv_still_anime_000240/adv_still_anime_000240.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000240/data/adv_still_anime_000240/adv_still_anime_000240.webp)
 (Caption): トレンド 新作発表 イベント逃走 フェァリィブゥケ カスタムカー スパイスカレー
 あられ: う……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000241/data/adv_still_anime_000241/adv_still_anime_000241.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000240/data/adv_still_anime_000240/adv_still_anime_000240.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000241/data/adv_still_anime_000241/adv_still_anime_000241.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000240/data/adv_still_anime_000240/adv_still_anime_000240.webp)
 (Caption): トレンド 新作発表 イベント逃走 フェァリィブゥケ カスタムカー スパイスカレー
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000241/data/adv_still_anime_000241/adv_still_anime_000241.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000241/data/adv_still_anime_000241/adv_still_anime_000241.webp)
 あられ: ……っ！
 (Transition)
 あられ: （痛い、嫌だ……）
@@ -110,7 +110,7 @@
 アカウントD: らららら時代から追ってたけどもういいや。 今回の件でクレマチス担降ります
 あられ: ！
 あられ: りっちゃん……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000242/data/adv_still_anime_000242/adv_still_anime_000242.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000242/data/adv_still_anime_000242/adv_still_anime_000242.webp)
 あられ: …………
 あられ: ウソ涙だ。ぼくの時と同じことしてる
 (Background change)
@@ -125,7 +125,7 @@
 (Background change)
 (Message) マネージャー: 今日はちゃんと休めた？
 (Message title) マネージャー
-[SkipLog] (Message send) あられ: ありがとうございます！ 大丈夫です！
+[SkipLog] (Message sending) あられ: ありがとうございます！ 大丈夫です！
 (Message) あられ: ありがとうございます！ 大丈夫です！
 あられ: （マネージャーさん、ほんと優しい～～……！）
 あられ: （……でもまわりのあったかさに甘えてられない）

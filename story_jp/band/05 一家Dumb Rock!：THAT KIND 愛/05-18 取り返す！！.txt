@@ -46,7 +46,7 @@
 蕾叶: （５人全員がもれなく幸せじゃないと ピースなファミリーって言えない）
 蕾叶: （誰かが犠牲になって成り立つ幸せなんて あっちゃいけないんだ）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000010/data/adv_still_charaillust_000010/adv_still_charaillust_000010.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000010/data/adv_still_charaillust_000010/adv_still_charaillust_000010.webp)
 蕾叶: あっ。もしもし、ばーちゃん？
 蕾叶の祖母: 『蕾叶〜〜！！　元気に飯食ってるか〜！？』
 祖母のバンドメンバーA: 『えっ、蕾叶から！？　お〜〜〜い！！ こっちは今日ライブだぞ〜〜！！』

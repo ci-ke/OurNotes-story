@@ -139,7 +139,7 @@
 心玖: ふふっ……あ〜もう、なんなのよこれ
 心玖: （ここではなんにも期待通りにならない。 それでも――……）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000011/data/adv_still_charaillust_000011/adv_still_charaillust_000011.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000011/data/adv_still_charaillust_000011/adv_still_charaillust_000011.webp)
 心玖: （あたしが帰りたいと思える、唯一の場所）
 心玖: ……ただいま……！
 (Transition)

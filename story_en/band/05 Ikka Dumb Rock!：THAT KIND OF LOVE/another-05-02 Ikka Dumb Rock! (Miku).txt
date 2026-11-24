@@ -80,11 +80,11 @@ Miku: *Sigh*... I'm telling you not to make a ruckus in my room.
 Shizuku: Miku, were you doing something on your phone just now?
 Miku: Well... yeah. But I'm finishing it up now.
 (Message title) Mother
-(Message send) Miku: Mother, I'm sorry for making you worry.
+(Message sending) Miku: Mother, I'm sorry for making you worry.
 (Message) Miku: Mother, I'm sorry for making you worry.
-(Message send) Miku: Life here is busy, but I'm doing fine, so don't worry.
+(Message sending) Miku: Life here is busy, but I'm doing fine, so don't worry.
 (Message) Miku: Life here is busy, but I'm doing fine, so don't worry.
-(Message send) Miku: If I ever need help, I'll come to you first. Thanks always!😊
+(Message sending) Miku: If I ever need help, I'll come to you first. Thanks always!😊
 (Message) Miku: If I ever need help, I'll come to you first. Thanks always!😊
 Miku: Phew...
 (Transition)

@@ -17,11 +17,11 @@
 にゃむ: （本物の役者に——）
 (Transition)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000087/data/adv_still_anime_000087/adv_still_anime_000087.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000087/data/adv_still_anime_000087/adv_still_anime_000087.webp)
 (Transition)
 にゃむ: （………すごい）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000117/data/adv_still_anime_000117/adv_still_anime_000117.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000117/data/adv_still_anime_000117/adv_still_anime_000117.webp)
 にゃむ: （これが、本物——）
 (Transition)
 (Background change)
@@ -72,7 +72,7 @@ MC: あははっ！　そっからか〜！ でも今は動画も配信もなん
 にゃむ: （ここまでやってきたんだし、なんでもやっていかないと）
 にゃむ: （絶対に芸能界で生き残ってみせる！ ……けど——）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000117/data/adv_still_anime_000117/adv_still_anime_000117.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000117/data/adv_still_anime_000117/adv_still_anime_000117.webp)
 (Transition)
 にゃむ: （——生き残ってどうするの？ たとえこのまま生き残っても、 本物の役者に、向かっていく勇気なんて……）
 にゃむ: （違う！　アタシは役者になるんだ！ そうじゃなきゃ、今までやってきたことが——）
@@ -90,7 +90,7 @@ MC: あははっ！　そっからか〜！ でも今は動画も配信もなん
 にゃむ: （なさけなか！！　 一番大事な時にどうしてあんな……！）
 にゃむ: （バンドは終わったんだから……！ なんでも踏み台にして、先に進まなきゃって……！）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000087/data/adv_still_anime_000087/adv_still_anime_000087.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000087/data/adv_still_anime_000087/adv_still_anime_000087.webp)
 (Transition)
 にゃむ: （……あれからずっとあの子が頭から離れない）
 にゃむ: （怖くて、大嫌いで……大好き）

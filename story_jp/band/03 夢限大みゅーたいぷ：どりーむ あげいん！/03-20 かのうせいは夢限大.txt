@@ -99,7 +99,7 @@
 律: それでは！ みんな揃って
 あられ: 夢限大～～～～～～～～～
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000014/data/adv_still_charaillust_000014/adv_still_charaillust_000014.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000014/data/adv_still_charaillust_000014/adv_still_charaillust_000014.webp)
 夢限大みゅーたいぷ: みゅーたいぷーー！
 (Transition)
 (Background change)

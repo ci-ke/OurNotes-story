@@ -9,7 +9,7 @@
 あられ: ……………ちらっ
 あられ: えっ！？
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000286/data/adv_still_anime_000286/adv_still_anime_000286.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000286/data/adv_still_anime_000286/adv_still_anime_000286.webp)
 (Caption): 歌美@utaskyat 私は中2から高2まで「歌美」名義でネット活動をしていました。 高1で「ららららがーるず」を作り、歌が上手な女の子たちと一緒に動画投稿や配信活動をしていました。 事務所所属やオリジナル曲発表など、活動は順調でしたが、私は高2でグループを脱退しました。 その時の事情と、その後グループで起きた出来事について、今お話しします。 今も頑張っている仲間の助けになればと思います。 あの時のことは謝っても許されないかも知れないけど、ずっとずっと応援しています。
 あられ: 歌美さん……！？
 (Transition)
@@ -83,7 +83,7 @@
 (Background change)
 マネージャー: ビオラちゃんからの契約終了の申し入れ、 正式に受理されました。 私はずっとビオラちゃんの味方だからね……
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000287/data/adv_still_anime_000287/adv_still_anime_000287.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000287/data/adv_still_anime_000287/adv_still_anime_000287.webp)
 ビオラ: ♪
 ビオラ: キラキラ♡
 (Transition)
@@ -107,10 +107,10 @@
 ビオラ: 私、輝きになりたかった
 ビオラ: みんなを笑顔にして、 落ち込んでる人も元気が出ちゃうような！
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000288/data/adv_still_anime_000288/adv_still_anime_000288.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000288/data/adv_still_anime_000288/adv_still_anime_000288.webp)
 ビオラ: キラキラ
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000289/data/adv_still_anime_000289/adv_still_anime_000289.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000289/data/adv_still_anime_000289/adv_still_anime_000289.webp)
 ビオラ: チカチカ
 (Transition)
 (Background change)
@@ -215,7 +215,7 @@
 あられ: はい……！
 (Transition)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000026/data/adv_still_charaillust_000026/adv_still_charaillust_000026.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000026/data/adv_still_charaillust_000026/adv_still_charaillust_000026.webp)
 あられ: はむっ……もぐもぐ……
 あられ: ごくんっ
 律: ――できたよ
@@ -243,7 +243,7 @@
 律: いいですね、バージョン無限
 (Transition)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000290/data/adv_still_anime_000290/adv_still_anime_000290.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000290/data/adv_still_anime_000290/adv_still_anime_000290.webp)
 (Caption): みゅーたいぷver.∞ （無限？無限大？）
 都子: こうですかね
 あられ: ……

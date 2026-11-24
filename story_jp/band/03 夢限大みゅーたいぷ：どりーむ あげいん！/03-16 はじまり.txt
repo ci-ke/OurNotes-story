@@ -83,7 +83,7 @@
 ユノ: 用もないのにメール出す訳ないんだし、 わざわざ所用って必要なくない？
 ユノ: …………
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000271/data/adv_still_anime_000271/adv_still_anime_000271.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000271/data/adv_still_anime_000271/adv_still_anime_000271.webp)
 ユノ: ……
 (Transition)
 : 会えるかな
@@ -187,10 +187,10 @@
 コハル: 誰かの夢を信じ合うことが、 自分の夢に向かう一歩になるって最高じゃん？
 ユノ: （あたしは……みんな楽しく前に進んで 自分だけ取り残されてると思って……）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000272/data/adv_still_anime_000272/adv_still_anime_000272.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000272/data/adv_still_anime_000272/adv_still_anime_000272.webp)
 ユノ: （あの歌詞の中に）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000273/data/adv_still_anime_000273/adv_still_anime_000273.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000273/data/adv_still_anime_000273/adv_still_anime_000273.webp)
 ユノ: （あたしもいたんだ……）
 (Transition)
 ユノ: …………
@@ -223,7 +223,7 @@
 ユノ: しーっ！　……あたしのサブ垢にＤＭして！
 コハル: わかった！
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000030/data/adv_still_charaillust_000030/adv_still_charaillust_000030.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000030/data/adv_still_charaillust_000030/adv_still_charaillust_000030.webp)
 ユノ: （解散は終わりじゃなくて、前向きな始まり、か）
 ユノ: ……
 ユノ: あ、なんかできそう

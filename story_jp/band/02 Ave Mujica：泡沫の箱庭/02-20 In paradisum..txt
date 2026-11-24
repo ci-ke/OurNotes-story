@@ -11,7 +11,7 @@
 
 愛音: ともりん、おはよー！
 燈: おはよう……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000165/data/adv_still_anime_000165/adv_still_anime_000165.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000165/data/adv_still_anime_000165/adv_still_anime_000165.webp)
 愛音: ……？　手紙？
 祥子: （燈へ。先日はAve Mujicaの問題に巻き込んでしまい、 申し訳ありません）
 (Transition)
@@ -19,7 +19,7 @@
 (Transition)
 (Background change)
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000166/data/adv_still_anime_000166/adv_still_anime_000166.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000166/data/adv_still_anime_000166/adv_still_anime_000166.webp)
 立希: は？　なに？
 初華: あ……好きなの違った？
 立希: え？　あ……三角さん？
@@ -48,7 +48,7 @@
 祥子: （けれど燈はそれでもわたくしに言葉をくれて、 救い上げてくれました）
 祥子: （はじめて出会った頃のように——）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000074/data/adv_still_anime_000074/adv_still_anime_000074.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000074/data/adv_still_anime_000074/adv_still_anime_000074.webp)
 祥子: （春日影の歌詞の中で燈は言っていたけれど わたくしにとってもCRYCHICは——）
 祥子: （光でしたわ）
 祥子: （あの時、離さないでと願ったあなたは 今、誰の手も離さない）
@@ -123,7 +123,7 @@
 祥子: 参りましょう
 (Transition)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000007/data/adv_still_charaillust_000007/adv_still_charaillust_000007.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000007/data/adv_still_charaillust_000007/adv_still_charaillust_000007.webp)
 祥子: この日、この夜は一度きり。カルペディエム——
 祥子: 今日という花を摘み、 今宵ひとときの享楽に溺れましょう
 海鈴: 享楽、ですか
@@ -184,56 +184,56 @@
 ドロリス (初華): まただ！　いつも聞こえてくるこの声
 ??? (オブリビオニス (祥子)): ドロリス、お前の本当の願いは？
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000167/data/adv_still_anime_000167/adv_still_anime_000167.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000168/data/adv_still_anime_000168/adv_still_anime_000168.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000167/data/adv_still_anime_000167/adv_still_anime_000167.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000168/data/adv_still_anime_000168/adv_still_anime_000168.webp)
 ドロリス (初華): ……っ！
 アモーリス (にゃむ): まさか
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000167/data/adv_still_anime_000167/adv_still_anime_000167.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000168/data/adv_still_anime_000168/adv_still_anime_000168.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000169/data/adv_still_anime_000169/adv_still_anime_000169.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000167/data/adv_still_anime_000167/adv_still_anime_000167.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000168/data/adv_still_anime_000168/adv_still_anime_000168.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000169/data/adv_still_anime_000169/adv_still_anime_000169.webp)
 ティモリス (海鈴): オブリビオニス。 忘却の女神よ、どうか私をあなたの騎士に
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000170/data/adv_still_anime_000170/adv_still_anime_000170.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000170/data/adv_still_anime_000170/adv_still_anime_000170.webp)
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000171/data/adv_still_anime_000171/adv_still_anime_000171.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000171/data/adv_still_anime_000171/adv_still_anime_000171.webp)
 ドロリス (初華): 待って！　僕もあなたの騎士に！　忘却の福音を——
 オブリビオニス (祥子): 幾度繰り返すのです？ 幾度忘却を与えても、あなたは楽園に戻ってくる
 ドロリス (初華): 何を言って……ここに来たのは今日が初めてで……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000172/data/adv_still_anime_000172/adv_still_anime_000172.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000172/data/adv_still_anime_000172/adv_still_anime_000172.webp)
 ??? (ドロリス (初華)): 本当に？
 ドロリス (初華): <size=175%>！？
 ??? (ドロリス (初華)): 思い出せ、ドロリス。何度この地を訪れた
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000173/data/adv_still_anime_000173/adv_still_anime_000173.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000173/data/adv_still_anime_000173/adv_still_anime_000173.webp)
 ??? (ドロリス (初華)): なぜオブリビオニスの名を知っている？ なぜお前は忘却を求める？
 ドロリス (初華): ……ただ、会いたくて……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000174/data/adv_still_anime_000174/adv_still_anime_000174.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000174/data/adv_still_anime_000174/adv_still_anime_000174.webp)
 オブリビオニス (祥子): あなたはわたくしの騎士ではない
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000173/data/adv_still_anime_000173/adv_still_anime_000173.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000174/data/adv_still_anime_000174/adv_still_anime_000174.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000175/data/adv_still_anime_000175/adv_still_anime_000175.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000173/data/adv_still_anime_000173/adv_still_anime_000173.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000174/data/adv_still_anime_000174/adv_still_anime_000174.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000175/data/adv_still_anime_000175/adv_still_anime_000175.webp)
 ドロリス (初華): ！　あなたを忘れる！ それでそばにいられるなら、すべて忘れます
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000176/data/adv_still_anime_000176/adv_still_anime_000176.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000176/data/adv_still_anime_000176/adv_still_anime_000176.webp)
 ドロリス (初華): あなたを忘れる、この悲しみすら忘れる
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000175/data/adv_still_anime_000175/adv_still_anime_000175.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000176/data/adv_still_anime_000176/adv_still_anime_000176.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000177/data/adv_still_anime_000177/adv_still_anime_000177.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000175/data/adv_still_anime_000175/adv_still_anime_000175.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000176/data/adv_still_anime_000176/adv_still_anime_000176.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000177/data/adv_still_anime_000177/adv_still_anime_000177.webp)
 オブリビオニス (祥子): ……ならば、剣を手に！
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000178/data/adv_still_anime_000178/adv_still_anime_000178.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000179/data/adv_still_anime_000179/adv_still_anime_000179.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000178/data/adv_still_anime_000178/adv_still_anime_000178.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000179/data/adv_still_anime_000179/adv_still_anime_000179.webp)
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000177/data/adv_still_anime_000177/adv_still_anime_000177.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000178/data/adv_still_anime_000178/adv_still_anime_000178.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000179/data/adv_still_anime_000179/adv_still_anime_000179.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000177/data/adv_still_anime_000177/adv_still_anime_000177.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000178/data/adv_still_anime_000178/adv_still_anime_000178.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000179/data/adv_still_anime_000179/adv_still_anime_000179.webp)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000180/data/adv_still_anime_000180/adv_still_anime_000180.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000180/data/adv_still_anime_000180/adv_still_anime_000180.webp)
 オブリビオニス (祥子): みなが忘れようと、忘却の神たるわたくしだけは忘れない。 やがて世界が終焉を迎えるその時まで——
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000181/data/adv_still_anime_000181/adv_still_anime_000181.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000181/data/adv_still_anime_000181/adv_still_anime_000181.webp)
 オブリビオニス (祥子): この黄昏の楽園に、わたくしは君臨し続ける！
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000180/data/adv_still_anime_000180/adv_still_anime_000180.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000181/data/adv_still_anime_000181/adv_still_anime_000181.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000180/data/adv_still_anime_000180/adv_still_anime_000180.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000181/data/adv_still_anime_000181/adv_still_anime_000181.webp)
 (Background change)
 (Video: https://assets.bdon.moe/ja/Cri/Video/adv/adv_movie_soranomujica_mujica_13/adv_movie_soranomujica_mujica_13/adv_movie_soranomujica_mujica_13.mp4)
 (Caption): 天球のMúsica　ライブシーン

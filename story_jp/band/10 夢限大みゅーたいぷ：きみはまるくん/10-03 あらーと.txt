@@ -89,6 +89,6 @@
 都子: ウガアアアアアア……！！
 律: <size=110%><r=・>一</r><r=・>緒</r><r=・>に</r></size>、がんばりましょう！
 都子: ……ガクリ
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000005/data/adv_still_misc_000005/adv_still_misc_000005.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000005/data/adv_still_misc_000005/adv_still_misc_000005.webp)
 (Background change)
 律: み……<size=150%>都子さーーーんっ！？

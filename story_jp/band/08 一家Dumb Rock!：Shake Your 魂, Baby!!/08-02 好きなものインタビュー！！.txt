@@ -52,7 +52,7 @@
 蓬咲: はいっ！！
 (Transition)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000001/data/adv_still_misc_000001/adv_still_misc_000001.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000001/data/adv_still_misc_000001/adv_still_misc_000001.webp)
 (Transition)
 蕾叶: んー……やっぱり、ファミリー……ですかね
 蕾叶: 私の人生に必要なものっていうか…… みんながいないと生きていけないんですよね
@@ -65,7 +65,7 @@
 蕾叶: はーい！
 寧月: では、続けよう
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000002/data/adv_still_misc_000002/adv_still_misc_000002.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000002/data/adv_still_misc_000002/adv_still_misc_000002.webp)
 (Transition)
 蕾叶: ファミリーに対して、ですか？ そうですね……
 蕾叶: こんなこと言ったら嘘くさいかもしれないけど……毎秒？ その感覚はありますね
@@ -79,7 +79,7 @@
 ちえり: もう充分話したでしょう！ 次はちえりの番ですっ
 ちえり: さあ、寧月。ちえりに聞きたいことはありませんか？ な〜んでも答えますよ！
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000001/data/adv_still_misc_000001/adv_still_misc_000001.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000001/data/adv_still_misc_000001/adv_still_misc_000001.webp)
 (Transition)
 ちえり: ちえり連合の部下たち〜〜〜！ 今日も最高の活躍をしたちえりに、 大歓声をあげたっていいんですよ〜〜！
 寧月: ？　誰に呼びかけているのだ？
@@ -92,7 +92,7 @@
 寧月: パフォーマンス込みの回答だったとは…… すごいな、チェリ
 ちえり: そうでしょう、そうでしょう！ もっと質問したっていいんですよ！
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000002/data/adv_still_misc_000002/adv_still_misc_000002.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000002/data/adv_still_misc_000002/adv_still_misc_000002.webp)
 (Transition)
 ちえり: もちろん震えます、そして燃えます！
 ちえり: 部下たちがドームを埋め尽くし ちえりのすごさにワーッと声をあげて――
@@ -102,7 +102,7 @@
 ちえり: あーもうっ、ちえりのインタビューの時間なのに！
 寧月: 心玖、すまない。 洗濯物を干す前に……
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000001/data/adv_still_misc_000001/adv_still_misc_000001.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000001/data/adv_still_misc_000001/adv_still_misc_000001.webp)
 (Transition)
 心玖: え……うーん、なんだろ……
 心玖: ギターはなんだかんだ好きだし…… あ、フレグランス系も結構好きかな

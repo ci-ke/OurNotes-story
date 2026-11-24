@@ -88,7 +88,7 @@
 群衆C: なんだ？ こいつも魔女の仲間か！？
 群衆D: こいつ……！ 暴れるなら捕らえてやる！
 召使 (祥子): 離してください……！　離せ……！！ 姫！！　姫……っ！！
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000046/data/adv_still_charaillust_000046/adv_still_charaillust_000046.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000046/data/adv_still_charaillust_000046/adv_still_charaillust_000046.webp)
 姫 (睦): ……
 姫 (睦): ――だあれ？
 召使 (祥子): ……！
@@ -107,7 +107,7 @@
 召使 (祥子): （もう何も演じる必要がなくなった彼女は、 もしかすると——）
 召使 (祥子): （永遠の終幕に安堵しているのかもしれない）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000047/data/adv_still_charaillust_000047/adv_still_charaillust_000047.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000047/data/adv_still_charaillust_000047/adv_still_charaillust_000047.webp)
 召使 (祥子): ――嗚呼、月よ！　夜の<r=しじま>静寂</r>を統べる銀の光よ！
 召使 (祥子): 数多の矢に穿たれた憐れな姫君へ、 せめて慈悲深き輝きを手向けたまえ……！
 (Transition)

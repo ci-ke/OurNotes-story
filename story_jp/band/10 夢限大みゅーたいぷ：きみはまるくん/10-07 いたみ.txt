@@ -42,7 +42,7 @@
 都子: …………はぁ
 都子: （やっぱりこの人たちは、変わらないんだ）
 都子: （私なんかとは、分かり合えることも――）
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000056/data/adv_still_charaillust_000056/adv_still_charaillust_000056.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000056/data/adv_still_charaillust_000056/adv_still_charaillust_000056.webp)
 都子: ……？　峰月さんが持ってる、それ……
 都子: まるくん……？
 律: はい！　私じゃやっぱり、ダメかもですけど……
@@ -77,9 +77,9 @@
 律: やりましたね都子さん！ このゴールは、みんなで掴み取った……あれ？
 都子: ……はひ……はひ……
 都子: がくり
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000005/data/adv_still_misc_000005/adv_still_misc_000005.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000005/data/adv_still_misc_000005/adv_still_misc_000005.webp)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000004/data/adv_still_misc_000004/adv_still_misc_000004.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000004/data/adv_still_misc_000004/adv_still_misc_000004.webp)
 律: み……<size=200%>都子さーーーん！？
 (Transition)
 (Background change)

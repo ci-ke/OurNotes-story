@@ -71,18 +71,18 @@
 (Background change)
 ユノ: （こいつらのやることに、理屈なんてないんだった……）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000300/data/adv_still_anime_000300/adv_still_anime_000300.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000301/data/adv_still_anime_000301/adv_still_anime_000301.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000302/data/adv_still_anime_000302/adv_still_anime_000302.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000303/data/adv_still_anime_000303/adv_still_anime_000303.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000304/data/adv_still_anime_000304/adv_still_anime_000304.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000300/data/adv_still_anime_000300/adv_still_anime_000300.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000301/data/adv_still_anime_000301/adv_still_anime_000301.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000302/data/adv_still_anime_000302/adv_still_anime_000302.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000303/data/adv_still_anime_000303/adv_still_anime_000303.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000304/data/adv_still_anime_000304/adv_still_anime_000304.webp)
 ユノ: （……あの時から、あったのは理屈じゃなくて……）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000300/data/adv_still_anime_000300/adv_still_anime_000300.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000301/data/adv_still_anime_000301/adv_still_anime_000301.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000302/data/adv_still_anime_000302/adv_still_anime_000302.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000303/data/adv_still_anime_000303/adv_still_anime_000303.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000304/data/adv_still_anime_000304/adv_still_anime_000304.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000300/data/adv_still_anime_000300/adv_still_anime_000300.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000301/data/adv_still_anime_000301/adv_still_anime_000301.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000302/data/adv_still_anime_000302/adv_still_anime_000302.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000303/data/adv_still_anime_000303/adv_still_anime_000303.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000304/data/adv_still_anime_000304/adv_still_anime_000304.webp)
 あられ & ののか: ？
 ユノ: ……あ～……
 ユノ: そのフレーズ、演奏してみて…… 歌ってみて、どうだった……？
@@ -107,7 +107,7 @@
 あられ: 大好きですっ！！！
 (Transition)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000049/data/adv_still_charaillust_000049/adv_still_charaillust_000049.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000049/data/adv_still_charaillust_000049/adv_still_charaillust_000049.webp)
 ユノ: ……あんな風に言われたら、応えないわけにいかないじゃん
 ユノ: 完成したと思ったのに……
 ユノ: （ほんっと、このバンドって変なヤツばっか……）

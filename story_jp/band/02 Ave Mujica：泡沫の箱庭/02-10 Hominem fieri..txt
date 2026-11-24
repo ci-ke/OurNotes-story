@@ -59,14 +59,14 @@
 そよ: あっ……じゃああれも……
 祥子: ……！
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000129/data/adv_still_anime_000129/adv_still_anime_000129.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000129/data/adv_still_anime_000129/adv_still_anime_000129.webp)
 モーティス (睦): 帰って！　顔も見たくないっ！
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000082/data/adv_still_anime_000082/adv_still_anime_000082.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000082/data/adv_still_anime_000082/adv_still_anime_000082.webp)
 劇中みなみ: 『帰って！　顔も見たくないっ！』
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000129/data/adv_still_anime_000129/adv_still_anime_000129.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000082/data/adv_still_anime_000082/adv_still_anime_000082.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000129/data/adv_still_anime_000129/adv_still_anime_000129.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000082/data/adv_still_anime_000082/adv_still_anime_000082.webp)
 祥子: （……そういうこと、ですの……）
 燈: なに……考えてるんだろう
 愛音 & そよ: ……
@@ -77,7 +77,7 @@
 祥子: （睦を傷つけただけでなく、自らの罪から 目を逸らして、見ないようにして、忘れたいなんて……）
 祥子: （何もわかっていなかった。 愚かで弱い人間……いえ、人間ですらありませんわ）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000019/data/adv_still_anime_000019/adv_still_anime_000019.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000019/data/adv_still_anime_000019/adv_still_anime_000019.webp)
 (Transition)
 祥子: 人間になりたい、って…… こういうこと、ですのね……
 祥子: ……あの子の言う通り、わたくしはひとでなしですわ。 うぅ……うっ……
@@ -92,7 +92,7 @@
 [豊川家 祥子の部屋]
 
 祥子: ……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000130/data/adv_still_anime_000130/adv_still_anime_000130.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000130/data/adv_still_anime_000130/adv_still_anime_000130.webp)
 (Transition)
 祥子: ……
 祥子: （燈はいつも必死で…… 出口の見えない道でも、彼女は足掻き続けている……）

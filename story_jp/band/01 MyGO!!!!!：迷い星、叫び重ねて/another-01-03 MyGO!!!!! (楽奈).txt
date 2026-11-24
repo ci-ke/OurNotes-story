@@ -4,7 +4,7 @@
 
 (Transition)
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000182/data/adv_still_anime_000182/adv_still_anime_000182.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000182/data/adv_still_anime_000182/adv_still_anime_000182.webp)
 らーな (楽奈): かっこいい
 らーな (楽奈): ギター、やる
 (Transition)
@@ -79,10 +79,10 @@
 (Background change)
 楽奈: ……
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000183/data/adv_still_anime_000183/adv_still_anime_000183.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000184/data/adv_still_anime_000184/adv_still_anime_000184.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000185/data/adv_still_anime_000185/adv_still_anime_000185.webp)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000186/data/adv_still_anime_000186/adv_still_anime_000186.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000183/data/adv_still_anime_000183/adv_still_anime_000183.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000184/data/adv_still_anime_000184/adv_still_anime_000184.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000185/data/adv_still_anime_000185/adv_still_anime_000185.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000186/data/adv_still_anime_000186/adv_still_anime_000186.webp)
 (Transition)
 (Background change)
 楽奈: まんぞく

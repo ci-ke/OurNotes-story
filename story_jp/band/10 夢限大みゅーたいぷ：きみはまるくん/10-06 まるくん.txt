@@ -64,7 +64,7 @@
 クラスメイトB: おえかきより、いっしょにおそとであそぼ！
 (Transition)
 みやこ (都子): そうだよね……みんな一緒が、いいことなんだよね
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000055/data/adv_still_charaillust_000055/adv_still_charaillust_000055.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000055/data/adv_still_charaillust_000055/adv_still_charaillust_000055.webp)
 みやこ (都子): わたしが、間違ってるんだよね……
 委員長: 練習、みんないくっていってるよ
 みやこ (都子): みんなと同じじゃなくって、おえかきばっかしてるから
@@ -73,7 +73,7 @@
 みやこ (都子): ずーっと１人でいる、わたしが――
 (Background change)
 ??? (？？？): <size=200%>うるせーーーーーー！！！
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000055/data/adv_still_charaillust_000055/adv_still_charaillust_000055.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000055/data/adv_still_charaillust_000055/adv_still_charaillust_000055.webp)
 みやこ (都子): ！？
 みやこ (都子): きみは……！
 お友達: 言われなくたってわかってんだよ！ 自分が変なやつだってことくらいな！

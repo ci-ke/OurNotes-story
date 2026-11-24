@@ -57,7 +57,7 @@
 蕾叶: 個人名が入るのはナシ！ ……あ、あった♪
 蕾叶: 私たちにぴったりすぎて、みんな腰抜かすぞ〜！ 聞いて驚け、その名も――
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000036/data/adv_still_charaillust_000036/adv_still_charaillust_000036.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000036/data/adv_still_charaillust_000036/adv_still_charaillust_000036.webp)
 (Caption): 一家Dumb Rock! 須賀蕾叶
 蕾叶: 『一家Dumb Rock!』
 一同: …………

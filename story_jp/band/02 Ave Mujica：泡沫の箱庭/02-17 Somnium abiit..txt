@@ -8,7 +8,7 @@
 (Transition)
 (Background change)
 祥子: ……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000130/data/adv_still_anime_000130/adv_still_anime_000130.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000130/data/adv_still_anime_000130/adv_still_anime_000130.webp)
 (Caption): 石の下の僕にも 温かい光を とどけてくれた まぶしくて 向き合えなかった 祥ちゃんは つたわらないものに かたちをくれた 祥ちゃんに 届きたくて届かない
 (Transition)
 (Background change)
@@ -30,10 +30,10 @@
 (Transition)
 (Background change)
 祥子: ……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000161/data/adv_still_anime_000161/adv_still_anime_000161.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000161/data/adv_still_anime_000161/adv_still_anime_000161.webp)
 (Caption): きっとまた 間違えてしまった でも正解なんて 知らないから ずっと探してる
 祥子: （己の言葉と行動に、責任を果たさねば——）
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000162/data/adv_still_anime_000162/adv_still_anime_000162.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000162/data/adv_still_anime_000162/adv_still_anime_000162.webp)
 (Transition)
 (Background change)
 

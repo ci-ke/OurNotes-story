@@ -14,7 +14,7 @@
 ののか: 見て見て！　グラウンドもある〜！
 あられ: なんかこう、林間学校を思い出しますね！
 律: ……ユノさん？　どうして離れたところに……
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000057/data/adv_still_charaillust_000057/adv_still_charaillust_000057.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/charaillust/adv_still_charaillust_000057/data/adv_still_charaillust_000057/adv_still_charaillust_000057.webp)
 ユノ: 虫はムリ虫はムリ虫はムリ虫はムリ
 律: ……なるほど。虫除けスプレーですか
 マネージャー: それじゃあ班長さん。 ここからの流れを教えてもらえる？

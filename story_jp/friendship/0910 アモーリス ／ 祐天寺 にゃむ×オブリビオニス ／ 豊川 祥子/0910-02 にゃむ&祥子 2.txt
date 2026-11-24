@@ -15,7 +15,7 @@
 祥子: ……あ、この子
 祥子: （似てる。お母様の形見の……）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000187/data/adv_still_anime_000187/adv_still_anime_000187.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000187/data/adv_still_anime_000187/adv_still_anime_000187.webp)
 祥子: （豊川の家に置いてきてしまった、あの子。 大丈夫かしら……）
 (Transition)
 にゃむ: うわっ、なにこれ人形？

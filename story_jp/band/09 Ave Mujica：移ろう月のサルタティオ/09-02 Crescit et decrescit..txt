@@ -140,6 +140,6 @@
 睦: ……
 睦: ――月……
 (Message title) 海鈴
-[SkipLog] (Message send) 睦: わかった
+[SkipLog] (Message sending) 睦: わかった
 (Message) 睦: わかった
 睦: ……おやすみなさい

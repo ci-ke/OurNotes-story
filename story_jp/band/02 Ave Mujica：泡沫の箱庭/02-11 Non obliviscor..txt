@@ -137,7 +137,7 @@ CRYCHIC……やれて、よかった……
 愛音: え、なになに？
 燈: 祥ちゃん、これ……
 祥子: このノート
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000131/data/adv_still_anime_000131/adv_still_anime_000131.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000131/data/adv_still_anime_000131/adv_still_anime_000131.webp)
 (Caption): 人間になりたいうた
 立希: 『人間になりたいうた』……歌詞変わってる。 最近書いてたのってこれ？　なんで？
 (Transition)
@@ -161,7 +161,7 @@ CRYCHIC……やれて、よかった……
 燈: え？　う……
 そよ: （祥ちゃんのこと、こんなふうに考えてたんだ）
 そよ: （でも、結局これ……燈ちゃんのうたじゃない）
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000131/data/adv_still_anime_000131/adv_still_anime_000131.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000131/data/adv_still_anime_000131/adv_still_anime_000131.webp)
 (Caption): 人間になりたいうた
 そよ: （燈ちゃんらしい歌詞。 いつもむき出しで……ほんと私には真似できないや）
 そよ: （悩んで、苦しんで、わかりたくてもわからなかった。 けど、そうだよね。 他の人のことなんて簡単にはわからないよね）

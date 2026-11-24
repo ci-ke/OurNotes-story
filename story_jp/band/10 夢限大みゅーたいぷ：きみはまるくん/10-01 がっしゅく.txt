@@ -13,7 +13,7 @@
 律: 大丈夫……大丈夫ですから！ 辛く厳しい道のりでも、みんなで乗り越えればきっと――
 都子: ウガアアアアアア……！！
 (Background change)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000003/data/adv_still_misc_000003/adv_still_misc_000003.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/misc/adv_still_misc_000003/data/adv_still_misc_000003/adv_still_misc_000003.webp)
 都子: ――拝啓、先週の私へ
 都子: きっと今頃、こうなるとも知らず 原稿に勤しんでいることでしょう
 都子: 一足先に、地獄で待っています

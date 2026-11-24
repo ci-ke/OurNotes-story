@@ -54,9 +54,9 @@
 愛音: う〜〜ん！　面接終わった〜！
 愛音: （手ごたえあったな～。 内申もいいし、まぁ問題なく入れるでしょ）
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000001/data/adv_still_anime_000001/adv_still_anime_000001.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000001/data/adv_still_anime_000001/adv_still_anime_000001.webp)
 (Transition)
-(CG insert: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000002/data/adv_still_anime_000002/adv_still_anime_000002.webp)
+(Illustration: https://assets.bdon.moe/ja/Adv/Still/anime/adv_still_anime_000002/data/adv_still_anime_000002/adv_still_anime_000002.webp)
 (Transition)
 愛音: ……ここで、やり直すんだ
 愛音: ……ん？
