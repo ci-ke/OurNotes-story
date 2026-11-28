@@ -1,0 +1,80 @@
+10998:adv_script_anotherstory_10998 My Very Own Flash of Light
+
+(Ah, I'm so glad I met you.)
+
+(Transition)
+(Background change)
+Houka: Would you please... allow me to join your band, Kanata-san?
+Natsume & Mahoro: Huh...?
+Kanata: Sure!
+Natsume & Mahoro: <size=150%>Whaaaat!?
+Nagi: She didn't even hesitate...
+Kanata: What? It's fine, isn't it? She seems pretty interesting!
+Houka: Thank you so much...! I promise I'll do my very best♡
+Mahoro: W-Wait, Kanata! Um... Houka-chan? What about your current band?
+Natsume: That's right! And you're the vocalist, aren't you? We don't have an opening for a vocalist.
+Houka: No need to worry♪ I'm not attached to being the vocalist, and I've already worked things out with my bandmates.
+Nagi: Huh...? Already? After just yesterday?
+Houka: Yes. I talked it through properly and left on good terms♪
+Houka: I'll play any instrument if needed. For Aqua Rapids, I guess that'd be drums?
+Houka: I've never played drums before, but I'm prepared to commit to it from now on, so please don't worry♪
+(Transition)
+Natsume & Mahoro & Nagi: ...
+Natsume: Hey, this one's probably a weirdo.
+Nagi: Senpai, you shouldn't say that when you've just met someone.
+Kanata: Ahaha, she's just as fun as I thought~!
+Mahoro: Oh, come on—this isn't funny. But... why go to such lengths to join us?
+Houka: I'm sorry for confusing you. But I really do want to join this band, no matter what.
+Houka: When I heard Kanata-san's music... I finally, finally understood.
+Houka: That I've been living all this time just so I could meet Kanata-san...!
+Kanata: ...
+Kanata: Haha, nice, nice...! Nice to have you, Houka.
+Houka: Yes...! I look forward to working with you all♡
+(Transition)
+(Background change)
+Kanata: Explosive☆Star Mine!! Come oooon!
+Natsume: Hey, don't swing the fireworks around! You idiot, Kanata!
+Nagi: Kanata, if you run around too much, you'll trip~
+Mahoro: Nagi-chan, let's do this next. The one that changes color three times!
+Houka: ...Hehe.
+Kanata: *Pant*... *Pant*... Ahaha, I ran too much... Ah, I'm beat.
+Houka: Natsume-san, you've got more stamina than I expected.
+Kanata: Our guitarist really is something else.
+Houka: Hehe, though you're the one who seems to have limitless energy at lives, Kanata-san.
+Kanata: Lives are a different story! ...Ah, by the way, Houka, do you hate noisy stuff?
+Houka: Huh? Not at all. I just enjoy watching.
+Kanata: Yeah? Then that's fine.
+Houka: ...Really, it's always so fun... and I'm so happy.
+Houka: Being by Kanata-san's side and feeling Kanata-san's music. I couldn't be happier.
+Houka: Thank you so much for letting me join the band back then.
+Kanata: ...Actually. ...I was happy too.
+Houka: Huh...?
+Kanata: That day, you told me you'd been living all this time just to meet me, right?
+Kanata: It felt like I'd become a part of someone's life, like I'd left a mark. It made me happy.
+Kanata: ...It made me feel like maybe my life had been worth living.
+Houka: ...Kanata-sa—
+(Transition)
+Kanata: Come on, let's go, Houka! Don't just sit there—up, up!
+Houka: Huh? Um—
+Kanata: I'll turn today, tomorrow, and the day after into unforgettable nights for you! Let's go have a blast!
+Houka: ...Hehe, yes!
+Houka: (Ah, I'm so glad I met you.)
+Houka: (My very own flash of light.)
+(Transition)
+Houka: Ahh...
+Houka: Why did you have to die, Kanata-san?
+Houka: ...?
+(Message) Hotaru-san: Houka-san, good work today.
+(Message title) Hotaru-san
+(Message) Hotaru-san: I'm sorry I didn't do well today.
+(Message) Hotaru-san: Tomorrow, I'll do my best so I can live up to your expectations, Houka-san!
+Houka: ...
+(Message title) Hotaru-san
+[SkipLog] (Message sending) Houka Izumi: Thank you for your concern.
+(Message) Houka Izumi: Thank you for your concern.
+[SkipLog] (Message sending) Houka Izumi: But it's okay if you don't push yourself too hard.
+(Message) Houka Izumi: But it's okay if you don't push yourself too hard.
+Houka: ...
+(Transition)
+(Background change)
+Houka: (There's no light left anywhere—)
