@@ -191,12 +191,18 @@
 (Transition)
 (Background change)
 あられ: ふ～ん……♪　ふふ～ん……♪
+(On-screen text): ピレネー | sakamakipyrene | メンバー引き抜いといてライブはない
 (Background change)
 あられ: ♪　いってきま～す！
+(On-screen text): 最上川速師 | aorikusahayashi | 煽ってて草 | 恐竜がれっと | kutashiikiikiikitteru | 謝罪が先だろ
 (Background change)
+(On-screen text): すきま | neko_ga_futtetekuru | アバター、クレマチスだって 隠す気もない | 銀河系鈍行 | plastic_soup_xyz | 煽りの達人 | あめ | candybookmart | みゅーたいぷってユノいるの？
 (Transition)
 (Background change)
+(On-screen text): sorbet | mizumoretube | 歌キレてなかった？ | 安土桃山 | murasakipower___ | キレたいのはフェアリィのファンだろ | mousse | ghost_bakery_199 | スジ通せ
 (Background change)
+(On-screen text): maquereaux | osposq | メンバーポス消ししてね | guimauve | deliciouscloser | 『メシウマ～』みたいなポスト 速攻で消してた | まばたきちゃん | kyou_wa_gohann_nashi | ヤバスギ
 (Background change)
+(On-screen text): のようなもの | romancyabetu | みゅーたいぷ はじまってる（嘲笑）
 (Transition)
 (Background change)
