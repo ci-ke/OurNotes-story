@@ -1,0 +1,52 @@
+11202:adv_script_surprise_11202 2026 Birthday: Nagi Kotohira (12/10)
+
+2026 Birthday: Nagi Kotohira (12/10)
+
+(Background change)
+Nagi: Well then, Shizuko-san. I've already put out the new releases. Please just handle closing the register later. I'm heading out first—bye.
+Nagi: ...?
+(Message) Mahoro: Nagi-chan, are you done with work already?
+(Message title) Mahoro
+Nagi: ...
+[SkipLog] (Message sending) Nagi: I just finished. I'm heading to the garage.
+(Message) Nagi: I just finished. I'm heading to the garage.
+Nagi: (...Mahoro's probably prepared something again this year. She's been restless for a while now.)
+Nagi: (...Well, I'll find out once I get there.)
+(Transition)
+(Background change)
+Nagi: Huh... it's pitch black... The lights—
+Nagi: ?
+(Background change)
+Mahoro: Nagi-chan, happy birthday~!
+Hotaru & Natsume & Houka: Happy birthday to you! Happy birthday. Happy birthday to you♪
+Nagi: ...Aha. Thanks.
+Mahoro: You're welcome!
+Mahoro: Oh, right! Aren't they going to celebrate your birthday at home today too? Like with a big dinner! Your mom's a great cook, Nagi-chan~
+Nagi: Well, probably. I think she's prepared all sorts of things, though.
+Mahoro: We shouldn't keep you out too late, right? Let's start practicing right away!
+Nagi: Ah, yeah...
+Nagi: (...So that was it, huh.)
+Nagi: ...? Isn't the case kinda light?
+Mahoro: ...!
+Mahoro: The case? I wonder why? Why don't you open it?
+Nagi: Yeah...
+Hotaru & Natsume & Houka: ...
+Nagi: Huh... what's this... A bouquet...?
+Mahoro: Surpriiiise! It's a candy bouquet! A present for you, Nagi-chan!
+Nagi: ...Oh. Anyway, are these all lollipops?
+Hotaru: Yes. We heard you like lollipops, Nagi-san, so we all went out and bought them.
+Natsume: They said I should at least come help pick out the candy, so I just tagged along reluctantly.
+Natsume: Oh, that espresso flavor's my pick. Good taste, huh?
+Nagi: ...Yeah, I guess.
+Hotaru: Houka-san did this lovely wrapping...
+Houka: Hehe, I tried to picture you, Nagi-san, and finished it with blue-toned ribbons for a mature look♪
+Nagi: I see. Thanks, everyone.
+Mahoro: ...You don't seem very surprised, Nagi-chan...
+Nagi: No, I'm surprised. And happy, too.
+Mahoro: Really?
+Nagi: Really, really.
+Natsume: She said it, so can't we just call it a success?
+Mahoro: Hmm... But I thought you'd be more surprised...
+Mahoro: So I'll try again next year!
+Nagi: Aha. Yeah, I'm looking forward to it.
+Nagi: ...
