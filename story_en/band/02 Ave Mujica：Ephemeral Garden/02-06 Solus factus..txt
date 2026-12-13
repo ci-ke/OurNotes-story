@@ -46,7 +46,7 @@ Nyamu: ...
 (Transition)
 (Background change)
 
-[Uika's Mansion - Living Room]
+[Uika's Apartment - Living Room]
 
 (Message title) Win-Wing-Production
 Sakiko: ...
@@ -79,7 +79,7 @@ Uika: Mana-chan...
 (Transition)
 (Background change)
 
-[Uika's Mansion - Loft]
+[Uika's Apartment - Loft]
 
 Uika: I'm back. Saki-chan, I brought pudding home! Saki-chan...?
 (Transition)
@@ -204,7 +204,7 @@ Nyamu: ...
 (Transition)
 (Background change)
 
-[Uika's Mansion - Loft]
+[Uika's Apartment - Loft]
 
 Uika: ...
 (Transition)
