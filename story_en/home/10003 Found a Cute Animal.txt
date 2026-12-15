@@ -9,61 +9,61 @@ Taki: Here, I put the drinks down. Come grab your own.
 Anon: What? Isn't that kinda slacking off on the job?
 
 
-2 10633:adv_script_home_10633 Found Cute Animals
+2 10633:adv_script_home_10633 Found a Cute Animal
 
 (Background change)
 Soyo: I told you I could do it myself.
 
 
-3 10634:adv_script_home_10634 Found Cute Animals
+3 10634:adv_script_home_10634 Found a Cute Animal
 
 (Background change)
 Soyo: Still... thank you, Tomori-chan.
 
 
-4 10635:adv_script_home_10635 Found Cute Animals
+4 10635:adv_script_home_10635 Found a Cute Animal
 
 (Background change)
 Anon: Oh! Soyorin, your finger looks so cute!
 
 
-5 10636:adv_script_home_10636 Found Cute Animals
+5 10636:adv_script_home_10636 Found a Cute Animal
 
 (Background change)
 Anon: What kind of penguin is that?
 
 
-6 10637:adv_script_home_10637 Found Cute Animals
+6 10637:adv_script_home_10637 Found a Cute Animal
 
 (Background change)
 Tomori: Ah, Ano-chan...!
 
 
-7 10638:adv_script_home_10638 Found Cute Animals
+7 10638:adv_script_home_10638 Found a Cute Animal
 
 (Background change)
 Tomori: It's called a Magellanic penguin...
 
 
-8 10639:adv_script_home_10639 Found Cute Animals
+8 10639:adv_script_home_10639 Found a Cute Animal
 
 (Background change)
 Taki: Keep it down.
 
 
-9 10640:adv_script_home_10640 Found Cute Animals
+9 10640:adv_script_home_10640 Found a Cute Animal
 
 (Background change)
 Taki: And you, stray cat, if you're gonna spread the stuff out, do it over here.
 
 
-10 10641:adv_script_home_10641 Found Cute Animals
+10 10641:adv_script_home_10641 Found a Cute Animal
 
 (Background change)
 Rāna: One cat... and another cat.
 
 
-11 10642:adv_script_home_10642 Found Cute Animals
+11 10642:adv_script_home_10642 Found a Cute Animal
 
 (Background change)
 Rāna: Lots of cats.
